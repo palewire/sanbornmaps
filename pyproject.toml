@@ -1,0 +1,27 @@
+[project]
+name = "sanbornmaps"
+version = "0.1.0"
+description = "Post Sanborn fire insurance maps to Mastodon"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "jupyterlab",
+    "mastodon-py",
+    "requests",
+]
+
+[dependency-groups]
+dev = [
+    "pre-commit",
+    "ruff",
+]
+# Only needed for the exploratory notebooks
+analysis = [
+    "matplotlib",
+    "numpy",
+    "opencv-python-headless",
+    "pandas",
+    "pillow",
+    "scipy",
+    "tqdm",
+]

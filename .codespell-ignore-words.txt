@@ -1,1 +1,3 @@
 # List of words codespell should ignore, one per line.
+fo
+ue

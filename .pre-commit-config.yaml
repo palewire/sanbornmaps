@@ -55,6 +55,7 @@ repos:
     rev: v1.5.0
     hooks:
       - id: detect-secrets
+        args: [--exclude-lines, '"image/(png|jpeg)":']
         exclude: >
           (?x)^(
             uv.lock|
